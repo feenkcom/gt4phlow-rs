@@ -15,7 +15,7 @@ GtRustPhlowAnyObject class >> primRelease: aHandle library: anFFILibrary [
 	anFFILibrary primPhlowAnyObjectRelease: aHandle
 ]
 
-{ #category : #'as yet unclassified' }
+{ #category : #printing }
 GtRustPhlowAnyObject >> gtInspectorTitleString [
 	| limitedString limit |
 	limit := 1000.
